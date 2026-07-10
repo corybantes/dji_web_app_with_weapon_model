@@ -1,0 +1,11 @@
+logLevel: info
+
+rtmp: yes
+rtmpAddress: :1935
+rtmpEncryption: "no"
+
+hls: no
+webrtc: no
+
+paths:
+  drone:

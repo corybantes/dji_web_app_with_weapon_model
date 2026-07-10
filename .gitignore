@@ -1,0 +1,4 @@
+venv
+venv/
+.snapshots/
+detr_weapon_model/
